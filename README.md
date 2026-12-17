@@ -1,6 +1,6 @@
 # OfficeBookingApp 
 
-This app was created usin Android Studio
+This app was created using Android Studio
 
 # IMPORTANT!!
 
