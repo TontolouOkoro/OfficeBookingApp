@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="66dp"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="#000000">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bookings"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="(Manager View)"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/MakeBookingBtn"
+            android:layout_width="180dp"
+            android:layout_height="48dp"
+            android:backgroundTint="#222222"
+            android:elevation="0dp"
+            android:text="MAKE BOOKING"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/YourBookingsBtn"
+            android:layout_width="180dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="60dp"
+            android:text="YOUR BOOKINGS"
+            android:textSize="12sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#222222"
+            android:elevation="0dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Management"
+            android:layout_marginTop="60dp"
+            android:textSize="20sp"/>
+
+
+        <Button
+            android:id="@+id/ViewAllBookingsBtn"
+            android:layout_width="180dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="20dp"
+            android:text="VIEW ALL BOOKINGS"
+            android:textSize="12sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#222222"
+            android:elevation="0dp"/>
+
+        <Button
+            android:id="@+id/BookingRequestsBtn"
+            android:layout_width="180dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="30dp"
+            android:text="BOOKING REQUESTS"
+            android:textSize="12sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#222222"
+            android:elevation="0dp"/>
+
+        <Button
+            android:id="@+id/CancelRequestsBtn"
+            android:layout_width="180dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="30dp"
+            android:text="CANCEL REQUESTS"
+            android:textSize="12sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#222222"
+            android:elevation="0dp"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="#FFFFFF">
+
+        <Button
+            android:id="@+id/DashboardButton"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="DASHBOARD"
+            android:textSize="12sp"
+            android:textColor="#000000"
+            android:backgroundTint="#FFFFFF"
+            android:elevation="0dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"/>
+
+        <Button
+            android:id="@+id/BookingsButton"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="BOOKINGS"
+            android:textSize="12sp"
+            android:textColor="#000000"
+            android:backgroundTint="#FFFFFF"
+            android:elevation="0dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

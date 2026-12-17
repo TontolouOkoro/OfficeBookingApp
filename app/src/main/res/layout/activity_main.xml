@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center">
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="200px"
+        android:textAllCaps="true"
+        android:text="office room booking"
+        android:textAlignment="center"
+        android:textColor="@color/black"></TextView>
+
+    <EditText
+        android:id="@+id/userID"
+        android:layout_width="300dp"
+        android:layout_height="150px"
+        android:textAllCaps="true"
+        android:hint="userid"
+        android:textColor="@color/black"
+        android:layout_marginTop="20dp"
+        android:drawablePadding="9dp"
+        ></EditText>
+
+    <EditText
+        android:id="@+id/password"
+        android:layout_width="300dp"
+        android:layout_height="150px"
+        android:inputType="textPassword"
+        android:hint="password"
+        android:textColor="@color/black"
+        android:layout_marginTop="20dp"
+        android:drawablePadding="9dp"
+        ></EditText>
+
+    <Button
+        android:id="@+id/myButton"
+        android:layout_marginTop="10dp"
+        android:layout_width="172dp"
+        android:layout_height="52dp"
+        android:text="L o g i n"
+        android:textColor="@color/white"
+        android:background="@color/black"></Button>
+
+
+</LinearLayout>
