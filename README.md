@@ -7,11 +7,11 @@ This app was created using Android Studio
 Before running this app be sure you are able to login using the default credentials for both:
 
 Manager:
-    User_id=manager1
+    Username=manager1
     password=123456
 
 Employee:
-    User_id=employee1
+    Username=employee1
     password=123456
 
 open up android studio and check the local database through the App Inspector tool. If the credentials are not found:
